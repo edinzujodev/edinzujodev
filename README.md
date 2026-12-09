@@ -1,36 +1,36 @@
-# Hi, I'm Edin 
+# Hi, I'm Edin
 
-**Senior Full-Stack Engineer** in Sarajevo, Bosnia and Herzegovina, working remotely (CET). I run [Easio](https://easiodev.com), where I build software for international clients.
+**Senior Full-Stack Engineer** in Sarajevo, Bosnia and Herzegovina, working remotely (CET). I run [Easio](https://easiodev.com), where I build software for international clients, who have rated my work excellent through Proxify.
 
-I turn complex ideas into production software. I have 15+ years of experience, 5+ of them leading teams of up to 10 engineers as architect, developer and mentor. I specialise in **Laravel and Vue.js** and work across the stack, including Node.js, Next.js, React.js, Python and Go. I've built enterprise CRMs, cross-platform mobile apps and AI platforms, and I like owning a product from idea to production.
+I turn complex ideas into production software. I have 15+ years of experience, 5+ of them leading teams of up to 10 engineers as architect, developer and mentor. I specialise in **Laravel and Vue.js** and work across the whole stack: APIs and databases, web and mobile apps, and AI. I've built enterprise CRMs, cross-platform mobile apps and AI platforms, and I like owning a product from idea to production.
 
 📄 **[Read my full resume](https://github.com/edinzujodev/Edin-Zujo-Resume)**
 
 ## What I've been working on
 
-- **Easio (2024 to now):** a hot-cache orchestrator and cross-platform push notifications (Capacitor, FCM, Mercure) for Energielenker Solutions. An AI integrations platform for a client's 10 partner companies, where agents create and edit documents with isolated account data. AI automation pipelines for marketing and finance that cut manual work by more than 50%.
-- **Sun-x, Munich (2023 to 2024):** Full-Stack Technical Lead for 5 engineers on a microservices project. The engineering group grew from 2 to 20, deployments became ten times faster, and data retrieval dropped from 5 minutes to 3 seconds across millions of daily records.
-- **Small Planet, New York (2022 to 2023):** built the corporate website from scratch, which tripled customer inquiries. I also built a 3D storefront and cut search latency by 70%.
-- **Code Line Solutions, Sarajevo (2017 to 2022):** led 10 engineers on an enterprise CRM used by 200 people in 4 countries and 10 departments.
-- **Alfa Energy, London (2011 to 2017):** built an executive reporting tool (sales rose 15% after rollout) and an enterprise intranet for 200 employees. I also received the Most Valued Alfarian Award.
+- **Easio (2024 to now):** for Energielenker Solutions, I built an energy device-control platform and its Android and iOS apps (Capacitor, native push with FCM and APNs), plus a hot-cache orchestrator with Mercure real-time updates. On my own, I built a multi-tenant AI integrations platform for a client's 10 partner companies, where AI agents create and edit documents with isolated account data. I also built AI automation pipelines in n8n for marketing and finance; users reported an 8-hour workflow cut to 2 hours.
+- **Sun-x, Munich (2023 to 2024):** Full-Stack Technical Lead for 5 engineers on a microservices platform. I architected the database and APIs, which cut a key reports call from 5 minutes to 3 seconds while importing millions of records a day. I automated deployments, which became roughly ten times faster, and interviewed, onboarded and mentored engineers as the group grew from 2 to 20.
+- **Small Planet, New York (2022 to 2023):** built the smallplanet.com corporate website, after which customer inquiries tripled. I also worked on a 3D shopping experience and Elasticsearch search, which cut catalogue search latency by 65% in A/B testing.
+- **Code Line Solutions, Sarajevo (2017 to 2022):** led 10 engineers on an enterprise CRM used by 200 people in 4 countries and 10 departments. In 10 days, I built an office-space app that ran COVID seat booking in all 4 countries.
+- **Alfa Energy, London (2011 to 2017):** built AlfaGoals, a sales tracking tool for 4 teams in 4 countries (sales rose 15% after rollout), and worked on an enterprise intranet for 200 employees. I also received the Most Valued Alfarian Award.
 
 ## Tech stack
 
 | | |
 |---|---|
-| **Languages** | PHP, JavaScript, TypeScript, Python, Go |
-| **Backend** | Laravel (Horizon), Node.js, Messenger, Mercure, REST APIs, OAuth 2.0 |
-| **Frontend** | Vue.js, Nuxt.js, React.js, Next.js, Angular, PrimeVue, Tailwind |
-| **Mobile** | Capacitor, iOS, Android, Kotlin, Swift, FCM |
-| **Databases** | MySQL, PostgreSQL, MSSQL, Redis, Elasticsearch |
-| **AI / Automation** | LLM integration, AI agent orchestration, n8n |
-| **DevOps** | Docker, Lando, GitLab CI/CD, AWS, Azure, Forge, Envoyer |
-| **Testing** | PHPUnit, Vitest, Jest, Playwright, Sentry |
-| **Practices** | Microservices, Agile/Scrum, GDPR compliance, code review, mentoring |
+| **Backend** | Laravel (Horizon, Reverb), Node.js, Symfony Messenger, Mercure, REST APIs, GraphQL, WebSockets, OAuth 2.0 |
+| **Frontend** | Vue.js, Nuxt.js, React.js, Next.js, Angular, PrimeVue, Tailwind, Three.js |
+| **Mobile** | Capacitor, iOS, Android, Firebase Cloud Messaging, APNs |
+| **CMS and e-commerce** | WordPress, Strapi, Directus, Smartstore, Mollie, Mux |
+| **Databases** | MySQL, PostgreSQL, MSSQL, Redis, Elasticsearch, Amazon Redshift |
+| **AI and automation** | LLM integration, AI agent orchestration, n8n |
+| **DevOps** | Docker, Lando, GitLab CI/CD, Bitbucket Pipelines, AWS, Azure, Forge, Envoyer |
+| **Testing and monitoring** | PHPUnit, Vitest, Jest, Playwright, k6, Sentry, Datadog |
+| **Practices** | Microservices, Agile/Scrum, GDPR compliance, technical SEO, code review, mentoring |
 
 ## Side projects
 
-- 🛡️ **[adblocker](https://github.com/edinzujodev/adblocker):** a network ad blocker for the Raspberry Pi, in the style of Pi-hole. It's a single Go binary with a dashboard for activity and block lists.
+- 🛡️ **[adblocker](https://github.com/edinzujodev/adblocker):** a network ad blocker for the Raspberry Pi, in the style of Pi-hole. One binary blocks ad and tracker domains and serves a dashboard for activity and block lists.
 - 🗺️ **[sarajevo-3d](https://github.com/edinzujodev/sarajevo-3d):** take photos with an Android app and your PC turns them into 3D models on a map, with no cloud.
 - 📒 **[crm-hubstaff](https://github.com/edinzujodev/crm-hubstaff):** a bookkeeping CRM that pulls task hours automatically from Hubstaff (Next.js 16, Drizzle, Postgres).
 - 📈 **[trend-radar](https://github.com/edinzujodev/trend-radar):** see what's trending in any topic across news, Reddit, HN, GitHub and Bluesky.
