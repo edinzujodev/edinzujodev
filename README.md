@@ -4,7 +4,7 @@
 
 I turn complex ideas into production software. I have 15+ years of experience, 5+ of them leading teams of up to 10 engineers as architect, developer and mentor. I work across the whole stack: APIs and databases, web and mobile apps, and AI. I've built enterprise CRMs, cross-platform mobile apps and AI platforms.
 
-Today I work as an AI orchestrator. I own the architecture, scope and code review, and run AI coding agents in parallel to do the implementation. That's how I took JoK from an empty repo to a live paid product in under three months, on my own. I like owning a product from idea to production, and I take responsibility for outcomes, not hours.
+Today I work as an AI orchestrator. I own the architecture, scope and code review, and run AI coding agents in parallel to do the implementation. That's how I took [JoK](https://github.com/edinzujodev/adblocker) from an empty repo to a live paid product in under three months, on my own. I like owning a product from idea to production, and I take responsibility for outcomes, not hours.
 
 📄 **[Read my full resume](https://github.com/edinzujodev/Edin-Zujo-Resume)**
 
@@ -33,7 +33,7 @@ Today I work as an AI orchestrator. I own the architecture, scope and code revie
 
 ## Side projects
 
-- 🛡️ **[adblocker](https://github.com/edinzujodev/adblocker):** a network ad blocker for the Raspberry Pi, in the style of Pi-hole. One binary blocks ad and tracker domains and serves a dashboard for activity and block lists.
+- 🛡️ **[JoK](https://github.com/edinzujodev/adblocker):** a privacy blocker for every device in your home, in the style of Pi-hole, running on a Raspberry Pi. ("Jok" means "no" in Bosnian.) One binary blocks ad and tracker domains and serves a dashboard for activity and block lists.
 - 🗺️ **[sarajevo-3d](https://github.com/edinzujodev/sarajevo-3d):** take photos with an Android app and your PC turns them into 3D models on a map, with no cloud.
 - 📒 **[crm-hubstaff](https://github.com/edinzujodev/crm-hubstaff):** a bookkeeping CRM that pulls task hours automatically from Hubstaff (Drizzle, Postgres).
 - 📈 **[trend-radar](https://github.com/edinzujodev/trend-radar):** see what's trending in any topic across news, Reddit, HN, GitHub and Bluesky.
