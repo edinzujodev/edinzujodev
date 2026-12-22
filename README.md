@@ -128,10 +128,48 @@ Client work built under [Easio](https://www.easiodev.com/work).
   <img src="assets/stack-icons-light.svg" width="828" alt="Main tools: Rust, Go, TypeScript, PHP, Laravel, Node.js, Vue.js, React.js, SQL, PostgreSQL, Redis, Symfony">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-full-dark.svg">
-  <img src="assets/stack-full-light.svg" width="828" alt="Languages: PHP, JavaScript, TypeScript, Python, Go, Rust, Kotlin, Swift, SQL. Backend: Laravel, Horizon, Reverb, Node.js, Symfony, Symfony Messenger, Mercure, Axum, REST APIs, GraphQL, WebSockets, OAuth 2.0. Frontend: Vue.js, Nuxt.js, React, Next.js, Angular, Ember.js, PrimeVue, Tailwind CSS, Three.js, Vite. Mobile: Capacitor, React Native (Expo), iOS, Android, Firebase Cloud Messaging, APNs. CMS and e-commerce: WordPress, Strapi, Directus, Smartstore, Mollie, Mux. Databases: MySQL, PostgreSQL, MSSQL, Redis, Elasticsearch, SQLite, Amazon Redshift, Cloudflare D1 / KV. AI and automation: LLM integration, AI agent orchestration, n8n, Temporal, Langfuse. DevOps: Docker, Kubernetes, Lando, GitLab CI/CD, Bitbucket Pipelines, AWS, Azure, Cloudflare Workers, Vercel, Forge, Envoyer. Testing and monitoring: PHPUnit, Vitest, Jest, Playwright, k6, Sentry, Datadog. Practices: Microservices, Agile / Scrum, GDPR compliance, technical SEO, code review, mentoring">
-</picture>
+<table>
+  <tr>
+    <td width="200" valign="top">Languages</td>
+    <td>Rust · Go · TypeScript · PHP · SQL · JavaScript · Python · Kotlin · Swift</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">Backend</td>
+    <td>Laravel · Horizon · Reverb · Node.js · Symfony · Symfony Messenger · Mercure · Axum · REST APIs · GraphQL · WebSockets · OAuth 2.0</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">Frontend</td>
+    <td>Vue.js · Nuxt.js · React · Next.js · Angular · Ember.js · PrimeVue · Tailwind CSS · Three.js · Vite</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">Mobile</td>
+    <td>Capacitor · React Native (Expo) · iOS · Android · Firebase Cloud Messaging · APNs</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">CMS and e-commerce</td>
+    <td>WordPress · Strapi · Directus · Smartstore · Mollie · Mux</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">Databases</td>
+    <td>MySQL · PostgreSQL · MSSQL · Redis · Elasticsearch · SQLite · Amazon Redshift · Cloudflare D1 / KV</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">AI and automation</td>
+    <td>LLM integration · AI agent orchestration · n8n · Temporal · Langfuse</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">DevOps</td>
+    <td>Docker · Kubernetes · Lando · GitLab CI/CD · Bitbucket Pipelines · AWS · Azure · Cloudflare Workers · Vercel · Forge · Envoyer</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">Testing and monitoring</td>
+    <td>PHPUnit · Vitest · Jest · Playwright · k6 · Sentry · Datadog</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">Practices</td>
+    <td>Microservices · Agile / Scrum · GDPR compliance · technical SEO · code review · mentoring</td>
+  </tr>
+</table>
 
 <br>
 
