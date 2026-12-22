@@ -145,7 +145,11 @@ Founder and volunteer of the charity organisation **Ruku na srce** (2011 to 2020
 
 Have a product to build? Book a call or send a message through [Easio](https://www.easiodev.com), or reach me directly:
 
-- 📧 [edinzujo@gmail.com](mailto:edinzujo@gmail.com)
-- 💼 [linkedin.com/in/edinzujo](https://linkedin.com/in/edinzujo)
-- ✍️ [medium.com/@edinzujo](https://medium.com/@edinzujo)
-- 🌐 [easiodev.com](https://www.easiodev.com)
+<p>
+  <a href="mailto:edinzujo@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://linkedin.com/in/edinzujo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://medium.com/@edinzujo"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://www.easiodev.com"><img src="https://img.shields.io/badge/easiodev.com-16233F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Easio website"></a>
+</p>
+
+<sub>edinzujo@gmail.com · linkedin.com/in/edinzujo · medium.com/@edinzujo</sub>
