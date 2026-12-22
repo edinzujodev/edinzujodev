@@ -71,15 +71,6 @@ Client work built under [Easio](https://www.easiodev.com/work). Each project has
       <sub>PHP · MySQL · Ember.js</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.easiodev.com/work/crm"><img src="assets/alfie-crm.webp" alt="Alfie CRM"></a><br>
-      <b><a href="https://www.easiodev.com/work/crm">Alfie CRM</a></b> for Code Line Solutions<br>
-      A company CRM for 200 users across four countries and 10 departments.<br>
-      <sub>Laravel · Vue.js · PostgreSQL · Azure</sub>
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
 </table>
 
 Also: AI automation pipelines in n8n for marketing and finance, where users reported an 8-hour workflow cut to 2 hours.
@@ -89,26 +80,33 @@ Also: AI automation pipelines in n8n for marketing and finance, where users repo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://djir.fyi"><img src="assets/djir.webp" alt="Đir, a trip finder for cheap multi-city round trips from Bosnia and Herzegovina"></a>
-      <br><b><a href="https://djir.fyi">Đir</a></b><br>
-      A trip finder that builds cheap multi-city round trips from Bosnia and Herzegovina out of the cheapest daily fares of Ryanair and Wizz Air. Rust scraper, Angular site, price alerts from a Cloudflare Worker.
-      <br><a href="https://www.easiodev.com/work/djir">Read more</a>
+      <a href="https://djir.fyi"><img src="assets/djir.webp" alt="Đir, a trip finder for cheap multi-city round trips from Bosnia and Herzegovina"></a><br>
+      <b><a href="https://djir.fyi">Đir</a></b><br>
+      A trip finder that builds cheap multi-city round trips from Bosnia and Herzegovina out of the cheapest daily fares of Ryanair and Wizz Air. Rust scraper, Angular site, price alerts from a Cloudflare Worker.<br>
+      <sub>Rust · Angular · Cloudflare Workers · <a href="https://www.easiodev.com/work/djir">Read more</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kingofolympus.party"><img src="assets/king-of-olympus.webp" alt="King of Olympus, the launch site for a Greek-myth card game"></a>
-      <br><b><a href="https://kingofolympus.party">King of Olympus</a></b><br>
-      The launch site and wishlist for a Greek-myth card game. Vue 3 and Tailwind, with Cloudflare Workers, D1 and Resend behind the sign-up.
-      <br><a href="https://www.easiodev.com/work/king-of-olympus">Read more</a>
+      <a href="https://kingofolympus.party"><img src="assets/king-of-olympus.webp" alt="King of Olympus, the launch site for a Greek-myth card game"></a><br>
+      <b><a href="https://kingofolympus.party">King of Olympus</a></b><br>
+      The launch site and wishlist for a Greek-myth card game. Vue 3 and Tailwind, with Cloudflare Workers, D1 and Resend behind the sign-up.<br>
+      <sub>Vue 3 · Tailwind · Cloudflare · <a href="https://www.easiodev.com/work/king-of-olympus">Read more</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/edinzujodev/adblocker"><img src="assets/jok.webp" alt="JoK, a home ad blocker with a web and mobile dashboard"></a><br>
+      <b><a href="https://github.com/edinzujodev/adblocker">JoK</a></b><br>
+      A home ad blocker in the style of Pi-hole, running on a Raspberry Pi. One Go binary blocks ad and tracker domains for every device in your home and serves a dashboard for activity, block groups and lists. ("Jok" means "no" in Bosnian.)<br>
+      <sub>Go · React · Expo · Raspberry Pi</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tally-zeta-sable.vercel.app"><img src="assets/tally.webp" alt="Tally, free open-source invoicing for developers and freelancers"></a><br>
+      <b><a href="https://github.com/edinzujodev/tally">Tally</a></b> · <a href="https://tally-zeta-sable.vercel.app">live demo</a><br>
+      Free, open-source invoicing for developers and freelancers. A Rust server and a SQLite file on your own computer, with a React and TypeScript app. PDF invoices in five languages, no account needed.<br>
+      <sub>Rust · SQLite · React · TypeScript</sub>
     </td>
   </tr>
 </table>
-
-- 🛡️ **[JoK](https://github.com/edinzujodev/adblocker):** a privacy blocker for every device in your home, in the style of Pi-hole, running on a Raspberry Pi. ("Jok" means "no" in Bosnian.) One binary blocks ad and tracker domains and serves a dashboard for activity and block lists.
-- 🗺️ **[sarajevo-3d](https://github.com/edinzujodev/sarajevo-3d):** take photos with an Android app and your PC turns them into 3D models on a map, with no cloud.
-- 📒 **[crm-hubstaff](https://github.com/edinzujodev/crm-hubstaff):** a bookkeeping CRM that pulls task hours automatically from Hubstaff (Drizzle, Postgres).
-- 📈 **[trend-radar](https://github.com/edinzujodev/trend-radar):** see what's trending in any topic across news, Reddit, HN, GitHub and Bluesky.
-- 🎮 **arena-shooter:** a third-person team arena shooter built with Godot 4.
-- 🕹️ **Roguelike:** a solo roguelike in Godot, aimed at a Steam release.
 
 ## Experience
 
@@ -125,20 +123,18 @@ Also: AI automation pipelines in n8n for marketing and finance, where users repo
 | | |
 |---|---|
 | **Languages** | PHP, JavaScript, TypeScript, Python, Go, Rust, Kotlin, Swift, SQL |
-| **Backend** | Laravel (Horizon, Reverb), Node.js, Symfony, Symfony Messenger, Mercure, REST APIs, GraphQL, WebSockets, OAuth 2.0 |
-| **Frontend** | Vue.js, Nuxt.js, React.js, Next.js, Angular, PrimeVue, Tailwind, Three.js |
-| **Mobile** | Capacitor, iOS, Android, Firebase Cloud Messaging, APNs |
+| **Backend** | Laravel (Horizon, Reverb), Node.js, Symfony, Symfony Messenger, Mercure, Axum, REST APIs, GraphQL, WebSockets, OAuth 2.0 |
+| **Frontend** | Vue.js, Nuxt.js, React.js, Next.js, Angular, Ember.js, PrimeVue, Tailwind, Three.js, Vite |
+| **Mobile** | Capacitor, React Native (Expo), iOS, Android, Firebase Cloud Messaging, APNs |
 | **CMS and e-commerce** | WordPress, Strapi, Directus, Smartstore, Mollie, Mux |
-| **Databases** | MySQL, PostgreSQL, MSSQL, Redis, Elasticsearch, Amazon Redshift, Cloudflare D1 / KV |
-| **AI and automation** | LLM integration, AI agent orchestration, n8n |
-| **DevOps** | Docker, Lando, GitLab CI/CD, Bitbucket Pipelines, AWS, Azure, Cloudflare, Forge, Envoyer |
+| **Databases** | MySQL, PostgreSQL, MSSQL, Redis, Elasticsearch, SQLite, Amazon Redshift, Cloudflare D1 / KV |
+| **AI and automation** | LLM integration, AI agent orchestration, n8n, Temporal, Langfuse |
+| **DevOps** | Docker, Kubernetes, Lando, GitLab CI/CD, Bitbucket Pipelines, AWS, Azure, Cloudflare (Workers), Vercel, Forge, Envoyer |
 | **Testing and monitoring** | PHPUnit, Vitest, Jest, Playwright, k6, Sentry, Datadog |
 | **Practices** | Microservices, Agile/Scrum, GDPR compliance, technical SEO, code review, mentoring |
 
-## Education and certifications
+## Certifications
 
-- MBA, University of Zagreb (9.8 / 10)
-- BSc in Computer Science, University of Buckingham
 - Data Protection (GDPR), Microsoft Azure Fundamentals, Artisan Laravel Developer, OpenJS Node.js Application Developer (JSNAD), Bulletproof Web (Ethical Hacking), Intermediate PostgreSQL
 
 ## Beyond code
