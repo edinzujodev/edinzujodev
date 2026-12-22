@@ -24,126 +24,142 @@ I run [**Easio**](https://www.easiodev.com), a full-stack engineering studio, wh
 
 Today I work as an AI orchestrator. I own the architecture, scope and code review, and run AI coding agents in parallel to do the implementation. That's how I took [JoK](https://github.com/edinzujodev/adblocker) from an empty repo to a live paid product in under three months, on my own. I like owning a product from idea to production, and I take responsibility for outcomes, not hours.
 
+<br>
+
 ## Selected work
 
-Client work built under [Easio](https://www.easiodev.com/work). Each project has its own page with the problem, what we built and the stack.
+Client work built under [Easio](https://www.easiodev.com/work).
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.easiodev.com/work/energy-app"><img src="assets/energy-app.webp" alt="Energy Management App"></a><br>
+      <a href="https://www.easiodev.com/work/energy-app"><img src="assets/energy-app.webp" alt="Energy Management App"></a><br><br>
       <b><a href="https://www.easiodev.com/work/energy-app">Energy Management App</a></b><br>
-      A web platform plus iOS and Android apps from one codebase for 120 business customers on the German market, with multi-tenant accounts, live device updates and push.<br>
+      Web platform and iOS and Android apps from one codebase for 120 business customers in Germany, with live device updates.<br><br>
       <sub>Vue 3 · Capacitor · Symfony · Mercure · Kubernetes</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.easiodev.com/work/ai-platform"><img src="assets/draftline.webp" alt="Draftline"></a><br>
+      <a href="https://www.easiodev.com/work/ai-platform"><img src="assets/draftline.webp" alt="Draftline"></a><br><br>
       <b><a href="https://www.easiodev.com/work/ai-platform">Draftline</a></b><br>
-      An AI agent platform installed at 10 partner companies, where agents create and edit documents with every account's data separated. A workflow went from five people to one.<br>
+      AI agents that create and edit documents, installed at 10 companies. A workflow went from five people to one.<br><br>
       <sub>Go · React · n8n · Temporal · Langfuse</sub>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.easiodev.com/work/calendar-sync"><img src="assets/nordicplanner.webp" alt="NordicPlanner"></a><br>
+      <a href="https://www.easiodev.com/work/calendar-sync"><img src="assets/nordicplanner.webp" alt="NordicPlanner"></a><br><br>
       <b><a href="https://www.easiodev.com/work/calendar-sync">NordicPlanner</a></b><br>
-      A scheduling platform for about 1,000 users, with two-way Microsoft 365 and partner calendar sync.<br>
+      Scheduling for about 1,000 users, with two-way Microsoft 365 and partner calendar sync.<br><br>
       <sub>Rust · React · Nuxt.js · Microsoft Graph</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.easiodev.com/work/solar-data"><img src="assets/solar-data.webp" alt="Solar Data"></a><br>
-      <b><a href="https://www.easiodev.com/work/solar-data">Solar Data</a></b> for Sun-x<br>
-      A solar monitoring platform and mobile apps for over 1,000 customers. A new database and APIs cut data retrieval from 5 minutes to 3 seconds.<br>
+      <a href="https://www.easiodev.com/work/solar-data"><img src="assets/solar-data.webp" alt="Solar Data"></a><br><br>
+      <b><a href="https://www.easiodev.com/work/solar-data">Solar Data</a></b><br>
+      Solar monitoring for over 1,000 customers. A new database and APIs cut data retrieval from 5 minutes to 3 seconds.<br><br>
       <sub>Laravel · Python · PostgreSQL · Redshift · Vue.js</sub>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.easiodev.com/work/agency"><img src="assets/small-planet.webp" alt="Small Planet"></a><br>
+      <a href="https://www.easiodev.com/work/agency"><img src="assets/small-planet.webp" alt="Small Planet"></a><br><br>
       <b><a href="https://www.easiodev.com/work/agency">Small Planet</a></b><br>
-      The agency website, which tripled client inquiries, plus a 3D shopping experience and e-commerce for its clients.<br>
+      Agency website that tripled client inquiries, plus a 3D shopping experience and e-commerce for its clients.<br><br>
       <sub>React · Vue · Three.js · Smartstore · Elasticsearch</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.easiodev.com/work/intranet"><img src="assets/alfagoals.webp" alt="AlfaGoals"></a><br>
-      <b><a href="https://www.easiodev.com/work/intranet">AlfaGoals</a></b> for Alfa Energy<br>
-      A sales goal tracking platform for four international sales teams. Sales rose 15% in the 3 months after rollout.<br>
+      <a href="https://www.easiodev.com/work/intranet"><img src="assets/alfagoals.webp" alt="AlfaGoals"></a><br><br>
+      <b><a href="https://www.easiodev.com/work/intranet">AlfaGoals</a></b><br>
+      Goal tracking for four international sales teams. Sales rose 15% in the 3 months after rollout.<br><br>
       <sub>PHP · MySQL · Ember.js</sub>
     </td>
   </tr>
 </table>
 
-Also: AI automation pipelines in n8n for marketing and finance, where users reported an 8-hour workflow cut to 2 hours.
+<br>
 
 ## Side projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://djir.fyi"><img src="assets/djir.webp" alt="Đir, a trip finder for cheap multi-city round trips from Bosnia and Herzegovina"></a><br>
+      <a href="https://djir.fyi"><img src="assets/djir.webp" alt="Đir"></a><br><br>
       <b><a href="https://djir.fyi">Đir</a></b><br>
-      A trip finder that builds cheap multi-city round trips from Bosnia and Herzegovina out of the cheapest daily fares of Ryanair and Wizz Air. Rust trip generator, Angular site, price alerts from a Cloudflare Worker.<br>
-      <sub>Rust · Angular · Cloudflare Workers · <a href="https://www.easiodev.com/work/djir">Read more</a></sub>
+      Finds cheap multi-city round trips from Bosnia and Herzegovina, built from the cheapest daily fares.<br><br>
+      <sub>Rust · Angular · Cloudflare Workers</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kingofolympus.party"><img src="assets/king-of-olympus.webp" alt="King of Olympus, the launch site for a Greek-myth card game"></a><br>
+      <a href="https://kingofolympus.party"><img src="assets/king-of-olympus.webp" alt="King of Olympus"></a><br><br>
       <b><a href="https://kingofolympus.party">King of Olympus</a></b><br>
-      The launch site and wishlist for a Greek-myth card game. Vue 3 and Tailwind, with Cloudflare Workers, D1 and Resend behind the sign-up.<br>
-      <sub>Vue 3 · Tailwind · Cloudflare · <a href="https://www.easiodev.com/work/king-of-olympus">Read more</a></sub>
+      Launch site and wishlist for a Greek-myth card game.<br><br>
+      <sub>Vue 3 · Tailwind CSS · Cloudflare D1 · Resend</sub>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/edinzujodev/adblocker"><img src="assets/jok.webp" alt="JoK, a home ad blocker with a web and mobile dashboard"></a><br>
+      <a href="https://github.com/edinzujodev/adblocker"><img src="assets/jok.webp" alt="JoK"></a><br><br>
       <b><a href="https://github.com/edinzujodev/adblocker">JoK</a></b><br>
-      A home ad blocker in the style of Pi-hole, running on a Raspberry Pi. One Go binary blocks ad and tracker domains for every device in your home and serves a dashboard for activity, block groups and lists. ("Jok" means "no" in Bosnian.)<br>
-      <sub>Go · React · Expo · Raspberry Pi</sub>
+      Home ad blocker for every device, running on a Raspberry Pi. "Jok" means "no" in Bosnian.<br><br>
+      <sub>Go · React · Expo</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://tally-zeta-sable.vercel.app"><img src="assets/tally.webp" alt="Tally, free open-source invoicing for developers and freelancers"></a><br>
-      <b><a href="https://github.com/edinzujodev/tally">Tally</a></b> · <a href="https://tally-zeta-sable.vercel.app">live demo</a><br>
-      Free, open-source invoicing for developers and freelancers. A Rust server and a SQLite file on your own computer, with a React and TypeScript app. PDF invoices in five languages, no account needed.<br>
+      <a href="https://github.com/edinzujodev/tally"><img src="assets/tally.webp" alt="Tally"></a><br><br>
+      <b><a href="https://github.com/edinzujodev/tally">Tally</a></b><br>
+      Free, open-source invoicing that runs on your own computer. <a href="https://tally-zeta-sable.vercel.app">Live demo</a><br><br>
       <sub>Rust · SQLite · React · TypeScript</sub>
     </td>
   </tr>
 </table>
 
+<br>
+
 ## Tech stack
 
-<img src="assets/languages.svg" width="828" alt="Languages: PHP, JavaScript, TypeScript, Python, Go, Rust, Kotlin, Swift, SQL">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-icons-dark.svg">
+  <img src="assets/stack-icons-light.svg" width="828" alt="Main tools: Rust, Go, TypeScript, PHP, Laravel, Node.js, Vue.js, React.js, SQL, PostgreSQL, Redis, Symfony">
+</picture>
 
-**Backend** &nbsp; Laravel (Horizon, Reverb) · Node.js · Symfony · Symfony Messenger · Mercure · Axum · REST APIs · GraphQL · WebSockets · OAuth 2.0<br><br>
-**Frontend** &nbsp; Vue.js · Nuxt.js · React · Next.js · Angular · Ember.js · PrimeVue · Tailwind CSS · Three.js · Vite<br><br>
-**Mobile** &nbsp; Capacitor · React Native (Expo) · iOS · Android · Firebase Cloud Messaging · APNs<br><br>
-**CMS and e-commerce** &nbsp; WordPress · Strapi · Directus · Smartstore · Mollie · Mux<br><br>
-**Databases** &nbsp; MySQL · PostgreSQL · MSSQL · Redis · Elasticsearch · SQLite · Amazon Redshift · Cloudflare D1 / KV<br><br>
-**AI and automation** &nbsp; LLM integration · AI agent orchestration · n8n · Temporal · Langfuse<br><br>
-**DevOps** &nbsp; Docker · Kubernetes · Lando · GitLab CI/CD · Bitbucket Pipelines · AWS · Azure · Cloudflare Workers · Vercel · Forge · Envoyer<br><br>
-**Testing and monitoring** &nbsp; PHPUnit · Vitest · Jest · Playwright · k6 · Sentry · Datadog<br><br>
-**Practices** &nbsp; Microservices · Agile / Scrum · GDPR compliance · technical SEO · code review · mentoring
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-full-dark.svg">
+  <img src="assets/stack-full-light.svg" width="828" alt="Languages: PHP, JavaScript, TypeScript, Python, Go, Rust, Kotlin, Swift, SQL. Backend: Laravel, Horizon, Reverb, Node.js, Symfony, Symfony Messenger, Mercure, Axum, REST APIs, GraphQL, WebSockets, OAuth 2.0. Frontend: Vue.js, Nuxt.js, React, Next.js, Angular, Ember.js, PrimeVue, Tailwind CSS, Three.js, Vite. Mobile: Capacitor, React Native (Expo), iOS, Android, Firebase Cloud Messaging, APNs. CMS and e-commerce: WordPress, Strapi, Directus, Smartstore, Mollie, Mux. Databases: MySQL, PostgreSQL, MSSQL, Redis, Elasticsearch, SQLite, Amazon Redshift, Cloudflare D1 / KV. AI and automation: LLM integration, AI agent orchestration, n8n, Temporal, Langfuse. DevOps: Docker, Kubernetes, Lando, GitLab CI/CD, Bitbucket Pipelines, AWS, Azure, Cloudflare Workers, Vercel, Forge, Envoyer. Testing and monitoring: PHPUnit, Vitest, Jest, Playwright, k6, Sentry, Datadog. Practices: Microservices, Agile / Scrum, GDPR compliance, technical SEO, code review, mentoring">
+</picture>
+
+<br>
 
 ## Certifications
 
-- [**Data Protection (GDPR Compliance)**](https://www.dataguard.com), DataGuard, 2024
-- [**Microsoft Certified: Azure Fundamentals**](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/), Microsoft, 2023
-- [**Artisan Laravel Developer**](https://certificates.dev/laravel), certificates.dev, 2022
-- [**OpenJS Node.js Application Developer (JSNAD)**](https://openjsf.org/certification/), OpenJS Foundation, 2017
-- [**Bulletproof Web (Ethical Hacking)**](https://academy387.com), Academy387, 2015
-- [**Intermediate PostgreSQL**](https://academy387.com), Academy387, 2012
+- [Data Protection (GDPR Compliance)](https://www.dataguard.com) · DataGuard · 2024
+- [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) · Microsoft · 2023
+- [Artisan Laravel Developer](https://certificates.dev/laravel) · certificates.dev · 2022
+- [OpenJS Node.js Application Developer (JSNAD)](https://openjsf.org/certification/) · OpenJS Foundation · 2017
+- [Bulletproof Web (Ethical Hacking)](https://academy387.com) · Academy387 · 2015
+- [Intermediate PostgreSQL](https://academy387.com) · Academy387 · 2012
+
+<br>
 
 ## Beyond code
 
-Founder and volunteer of the charity organisation **[Ruku na srce](https://rukunasrce.ba/)** (2011 to 2020).
+Founder and volunteer of the charity organisation [Ruku na srce](https://rukunasrce.ba/) (2011 to 2020).
+
+<br>
 
 ## Get in touch
 
-Have a product to build? Book a call or send a message through [Easio](https://www.easiodev.com), or reach me directly:
+Have a product to build? Book a call or send me a message.
 
 <p>
-  <a href="https://calendly.com/edinzujo"><img src="https://img.shields.io/badge/Book%20a%20call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a call on Calendly"></a>
-  <a href="mailto:edinzujo@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://linkedin.com/in/edinzujo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://medium.com/@edinzujo"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
-  <a href="https://www.easiodev.com"><img src="https://img.shields.io/badge/Easio-16233F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Easio website"></a>
+  <a href="https://calendly.com/edinzujo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-call-dark.svg"><img src="assets/contact-call-light.svg" width="150" alt="Book a call"></picture></a>
+  <a href="mailto:edinzujo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg"><img src="assets/contact-email-light.svg" width="150" alt="Email"></picture></a>
+  <a href="https://linkedin.com/in/edinzujo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img src="assets/contact-linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
+  <a href="https://medium.com/@edinzujo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-medium-dark.svg"><img src="assets/contact-medium-light.svg" width="150" alt="Medium"></picture></a>
+  <a href="https://www.easiodev.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-easio-dark.svg"><img src="assets/contact-easio-light.svg" width="150" alt="Easio"></picture></a>
 </p>
-
