@@ -120,18 +120,136 @@ Also: AI automation pipelines in n8n for marketing and finance, where users repo
 
 ## Tech stack
 
-| | |
-|---|---|
-| **Languages** | PHP, JavaScript, TypeScript, Python, Go, Rust, Kotlin, Swift, SQL |
-| **Backend** | Laravel (Horizon, Reverb), Node.js, Symfony, Symfony Messenger, Mercure, Axum, REST APIs, GraphQL, WebSockets, OAuth 2.0 |
-| **Frontend** | Vue.js, Nuxt.js, React.js, Next.js, Angular, Ember.js, PrimeVue, Tailwind, Three.js, Vite |
-| **Mobile** | Capacitor, React Native (Expo), iOS, Android, Firebase Cloud Messaging, APNs |
-| **CMS and e-commerce** | WordPress, Strapi, Directus, Smartstore, Mollie, Mux |
-| **Databases** | MySQL, PostgreSQL, MSSQL, Redis, Elasticsearch, SQLite, Amazon Redshift, Cloudflare D1 / KV |
-| **AI and automation** | LLM integration, AI agent orchestration, n8n, Temporal, Langfuse |
-| **DevOps** | Docker, Kubernetes, Lando, GitLab CI/CD, Bitbucket Pipelines, AWS, Azure, Cloudflare (Workers), Vercel, Forge, Envoyer |
-| **Testing and monitoring** | PHPUnit, Vitest, Jest, Playwright, k6, Sentry, Datadog |
-| **Practices** | Microservices, Agile/Scrum, GDPR compliance, technical SEO, code review, mentoring |
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+</p>
+
+**Backend**
+
+<p>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/Laravel%20Horizon-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Horizon">
+  <img src="https://img.shields.io/badge/Laravel%20Reverb-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Reverb">
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white" alt="Symfony">
+  <img src="https://img.shields.io/badge/Symfony%20Messenger-000000?style=flat-square&logo=symfony&logoColor=white" alt="Symfony Messenger">
+  <img src="https://img.shields.io/badge/Mercure-475569?style=flat-square" alt="Mercure">
+  <img src="https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white" alt="Axum">
+  <img src="https://img.shields.io/badge/REST%20APIs-475569?style=flat-square" alt="REST APIs">
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL">
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets">
+  <img src="https://img.shields.io/badge/OAuth%202.0-EB5424?style=flat-square&logo=auth0&logoColor=white" alt="OAuth 2.0">
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
+  <img src="https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxt&logoColor=white" alt="Nuxt.js">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Angular-0F0F11?style=flat-square&logo=angular&logoColor=white" alt="Angular">
+  <img src="https://img.shields.io/badge/Ember.js-E04E39?style=flat-square&logo=emberdotjs&logoColor=white" alt="Ember.js">
+  <img src="https://img.shields.io/badge/PrimeVue-41B883?style=flat-square&logo=primevue&logoColor=white" alt="PrimeVue">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
+  <img src="https://img.shields.io/badge/Vite-9135FF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+</p>
+
+**Mobile**
+
+<p>
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor">
+  <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-1C2024?style=flat-square&logo=expo&logoColor=white" alt="Expo">
+  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white" alt="iOS">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android">
+  <img src="https://img.shields.io/badge/Firebase%20Cloud%20Messaging-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase Cloud Messaging">
+  <img src="https://img.shields.io/badge/APNs-000000?style=flat-square&logo=apple&logoColor=white" alt="APNs">
+</p>
+
+**CMS and e-commerce**
+
+<p>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress">
+  <img src="https://img.shields.io/badge/Strapi-4945FF?style=flat-square&logo=strapi&logoColor=white" alt="Strapi">
+  <img src="https://img.shields.io/badge/Directus-263238?style=flat-square&logo=directus&logoColor=white" alt="Directus">
+  <img src="https://img.shields.io/badge/Smartstore-475569?style=flat-square" alt="Smartstore">
+  <img src="https://img.shields.io/badge/Mollie-000000?style=flat-square" alt="Mollie">
+  <img src="https://img.shields.io/badge/Mux-FB2490?style=flat-square" alt="Mux">
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MSSQL-CC2927?style=flat-square" alt="MSSQL">
+  <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=flat-square" alt="Amazon Redshift">
+  <img src="https://img.shields.io/badge/Cloudflare%20D1%20%2F%20KV-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare D1 / KV">
+</p>
+
+**AI and automation**
+
+<p>
+  <img src="https://img.shields.io/badge/LLM%20integration-475569?style=flat-square" alt="LLM integration">
+  <img src="https://img.shields.io/badge/AI%20agent%20orchestration-475569?style=flat-square" alt="AI agent orchestration">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Temporal-000000?style=flat-square&logo=temporal&logoColor=white" alt="Temporal">
+  <img src="https://img.shields.io/badge/Langfuse-1F2937?style=flat-square" alt="Langfuse">
+</p>
+
+**DevOps**
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Lando-FF66C4?style=flat-square" alt="Lando">
+  <img src="https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD">
+  <img src="https://img.shields.io/badge/Bitbucket%20Pipelines-0052CC?style=flat-square&logo=bitbucket&logoColor=white" alt="Bitbucket Pipelines">
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" alt="AWS">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square" alt="Azure">
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Laravel%20Forge-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Forge">
+  <img src="https://img.shields.io/badge/Envoyer-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Envoyer">
+</p>
+
+**Testing and monitoring**
+
+<p>
+  <img src="https://img.shields.io/badge/PHPUnit-366488?style=flat-square" alt="PHPUnit">
+  <img src="https://img.shields.io/badge/Vitest-00FF74?style=flat-square&logo=vitest&logoColor=black" alt="Vitest">
+  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright">
+  <img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6">
+  <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry">
+  <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog">
+</p>
+
+**Practices**
+
+<p>
+  <img src="https://img.shields.io/badge/Microservices-475569?style=flat-square" alt="Microservices">
+  <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-475569?style=flat-square" alt="Agile / Scrum">
+  <img src="https://img.shields.io/badge/GDPR%20compliance-475569?style=flat-square" alt="GDPR compliance">
+  <img src="https://img.shields.io/badge/Technical%20SEO-475569?style=flat-square" alt="Technical SEO">
+  <img src="https://img.shields.io/badge/Code%20review-475569?style=flat-square" alt="Code review">
+  <img src="https://img.shields.io/badge/Mentoring-475569?style=flat-square" alt="Mentoring">
+</p>
 
 ## Certifications
 
@@ -139,17 +257,17 @@ Also: AI automation pipelines in n8n for marketing and finance, where users repo
 
 ## Beyond code
 
-Founder and volunteer of the charity organisation **Ruku na srce** (2011 to 2020).
+Founder and volunteer of the charity organisation **[Ruku na srce](https://rukunasrce.ba/)** (2011 to 2020).
 
 ## Get in touch
 
 Have a product to build? Book a call or send a message through [Easio](https://www.easiodev.com), or reach me directly:
 
 <p>
+  <a href="https://calendly.com/edinzujo"><img src="https://img.shields.io/badge/Book%20a%20call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a call on Calendly"></a>
   <a href="mailto:edinzujo@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://linkedin.com/in/edinzujo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://medium.com/@edinzujo"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://www.easiodev.com"><img src="https://img.shields.io/badge/easiodev.com-16233F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Easio website"></a>
 </p>
 
-<sub>edinzujo@gmail.com · linkedin.com/in/edinzujo · medium.com/@edinzujo</sub>
