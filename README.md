@@ -151,7 +151,7 @@ Client work built under [Easio](https://www.easiodev.com/work).
   </tr>
   <tr>
     <td width="200" valign="top">Databases</td>
-    <td>MySQL · PostgreSQL · MSSQL · Redis · Elasticsearch · SQLite · Amazon Redshift · Cloudflare D1 / KV</td>
+    <td>PostgreSQL · Redis · MySQL · MSSQL · Elasticsearch · SQLite · Amazon Redshift · Cloudflare D1 / KV</td>
   </tr>
   <tr>
     <td width="200" valign="top">AI and automation</td>
