@@ -82,7 +82,7 @@ Also: AI automation pipelines in n8n for marketing and finance, where users repo
     <td width="50%" valign="top">
       <a href="https://djir.fyi"><img src="assets/djir.webp" alt="Đir, a trip finder for cheap multi-city round trips from Bosnia and Herzegovina"></a><br>
       <b><a href="https://djir.fyi">Đir</a></b><br>
-      A trip finder that builds cheap multi-city round trips from Bosnia and Herzegovina out of the cheapest daily fares of Ryanair and Wizz Air. Rust scraper, Angular site, price alerts from a Cloudflare Worker.<br>
+      A trip finder that builds cheap multi-city round trips from Bosnia and Herzegovina out of the cheapest daily fares of Ryanair and Wizz Air. Rust trip generator, Angular site, price alerts from a Cloudflare Worker.<br>
       <sub>Rust · Angular · Cloudflare Workers · <a href="https://www.easiodev.com/work/djir">Read more</a></sub>
     </td>
     <td width="50%" valign="top">
