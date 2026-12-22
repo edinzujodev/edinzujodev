@@ -110,44 +110,17 @@ Also: AI automation pipelines in n8n for marketing and finance, where users repo
 
 ## Tech stack
 
-<p>
-  <img src="assets/lang/php.svg" width="140" height="38" alt="PHP">
-  <img src="assets/lang/javascript.svg" width="140" height="38" alt="JavaScript">
-  <img src="assets/lang/typescript.svg" width="140" height="38" alt="TypeScript">
-  <img src="assets/lang/python.svg" width="140" height="38" alt="Python">
-  <img src="assets/lang/go.svg" width="140" height="38" alt="Go">
-  <img src="assets/lang/rust.svg" width="140" height="38" alt="Rust">
-  <img src="assets/lang/kotlin.svg" width="140" height="38" alt="Kotlin">
-  <img src="assets/lang/swift.svg" width="140" height="38" alt="Swift">
-  <img src="assets/lang/sql.svg" width="140" height="38" alt="SQL">
-</p>
+<img src="assets/languages.svg" width="828" alt="Languages: PHP, JavaScript, TypeScript, Python, Go, Rust, Kotlin, Swift, SQL">
 
-**Backend**  
-Laravel (Horizon, Reverb), Node.js, Symfony, Symfony Messenger, Mercure, Axum, REST APIs, GraphQL, WebSockets, OAuth 2.0
-
-**Frontend**  
-Vue.js, Nuxt.js, React, Next.js, Angular, Ember.js, PrimeVue, Tailwind CSS, Three.js, Vite
-
-**Mobile**  
-Capacitor, React Native (Expo), iOS, Android, Firebase Cloud Messaging, APNs
-
-**CMS and e-commerce**  
-WordPress, Strapi, Directus, Smartstore, Mollie, Mux
-
-**Databases**  
-MySQL, PostgreSQL, MSSQL, Redis, Elasticsearch, SQLite, Amazon Redshift, Cloudflare D1 / KV
-
-**AI and automation**  
-LLM integration, AI agent orchestration, n8n, Temporal, Langfuse
-
-**DevOps**  
-Docker, Kubernetes, Lando, GitLab CI/CD, Bitbucket Pipelines, AWS, Azure, Cloudflare Workers, Vercel, Forge, Envoyer
-
-**Testing and monitoring**  
-PHPUnit, Vitest, Jest, Playwright, k6, Sentry, Datadog
-
-**Practices**  
-Microservices, Agile / Scrum, GDPR compliance, technical SEO, code review, mentoring
+**Backend** &nbsp; Laravel (Horizon, Reverb) · Node.js · Symfony · Symfony Messenger · Mercure · Axum · REST APIs · GraphQL · WebSockets · OAuth 2.0<br><br>
+**Frontend** &nbsp; Vue.js · Nuxt.js · React · Next.js · Angular · Ember.js · PrimeVue · Tailwind CSS · Three.js · Vite<br><br>
+**Mobile** &nbsp; Capacitor · React Native (Expo) · iOS · Android · Firebase Cloud Messaging · APNs<br><br>
+**CMS and e-commerce** &nbsp; WordPress · Strapi · Directus · Smartstore · Mollie · Mux<br><br>
+**Databases** &nbsp; MySQL · PostgreSQL · MSSQL · Redis · Elasticsearch · SQLite · Amazon Redshift · Cloudflare D1 / KV<br><br>
+**AI and automation** &nbsp; LLM integration · AI agent orchestration · n8n · Temporal · Langfuse<br><br>
+**DevOps** &nbsp; Docker · Kubernetes · Lando · GitLab CI/CD · Bitbucket Pipelines · AWS · Azure · Cloudflare Workers · Vercel · Forge · Envoyer<br><br>
+**Testing and monitoring** &nbsp; PHPUnit · Vitest · Jest · Playwright · k6 · Sentry · Datadog<br><br>
+**Practices** &nbsp; Microservices · Agile / Scrum · GDPR compliance · technical SEO · code review · mentoring
 
 ## Certifications
 
